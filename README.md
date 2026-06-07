@@ -32,3 +32,9 @@ Combining posture + weight data will help industries:
 ✅ Improve worker safety  
 ✅ Meet Industry 5.0 goals (humans + machines working together)  
 ✅ Reduce healthcare costs from MSDs  
+
+---
+### ***Contributions"
+- Article : (just here)[https://dl.acm.org/doi/10.1145/3802842.3802900]
+- Dataset : (dataset_weight_estimation)[https://www.kaggle.com/datasets/nadialahya/dataset-weight-estimation]
+- Poster (presentented at the (MOCO'26)[https://moco26.movementcomputing.org/]) : 
