@@ -1,5 +1,12 @@
 # Project Summary: Ergonomics & AI for Safer Workplaces
 
+--- 
+### Contributions
+- **Article:** [Just Here](https://dl.acm.org/doi/10.1145/3802842.3802900)
+- **Dataset:** [Dataset Weight Estimation](https://www.kaggle.com/datasets/nadialahya/dataset-weight-estimation)
+- **Poster** (presented at [MOCO'26](https://moco26.movementcomputing.org/)): TODO: mist me added
+---
+
 ### **Context**  
 - **Industry 5.0** focuses on human-centered tech and worker safety.  
 - **Problem**: 80% of work-related injuries in Occitanie (France) are musculoskeletal disorders (MSDs) caused by repetitive tasks or heavy lifting.  
@@ -32,9 +39,3 @@ Combining posture + weight data will help industries:
 ✅ Improve worker safety  
 ✅ Meet Industry 5.0 goals (humans + machines working together)  
 ✅ Reduce healthcare costs from MSDs  
-
----
-### ***Contributions"
-- Article : (just here)[https://dl.acm.org/doi/10.1145/3802842.3802900]
-- Dataset : (dataset_weight_estimation)[https://www.kaggle.com/datasets/nadialahya/dataset-weight-estimation]
-- Poster (presentented at the (MOCO'26)[https://moco26.movementcomputing.org/]) : 
