@@ -2,9 +2,9 @@
 
 --- 
 ### Contributions
-- **Article:** [Just Here](https://dl.acm.org/doi/10.1145/3802842.3802900)
+- **Article:** [Just here](https://dl.acm.org/doi/10.1145/3802842.3802900)
 - **Dataset:** [Dataset Weight Estimation](https://www.kaggle.com/datasets/nadialahya/dataset-weight-estimation)
-- **Poster** (presented at [MOCO'26](https://moco26.movementcomputing.org/)): TODO: mist me added
+- **Poster** (presented at [MOCO'26](https://moco26.movementcomputing.org/)): [View poster](./EuromovDHM_Poster_Moco_EstimationLoad.pdf)
 ---
 
 ### **Context**  
